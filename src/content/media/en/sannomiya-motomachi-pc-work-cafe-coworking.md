@@ -18,7 +18,7 @@ Many people search for cafés in **Sannomiya** or **Motomachi** where they can o
 
 In this article we share **what to keep in mind when working from a café** and **another option when you want to focus for several hours or more**.
 
-## 1. Tips for working from a café
+## Tips for working from a café
 
 Cafés are primarily for food and drink, but they are also used for study and remote work. Keeping the following in mind helps you avoid friction with staff and other guests.
 
@@ -27,7 +27,7 @@ Cafés are primarily for food and drink, but they are also used for study and re
 
 On the other hand, with a good drink in hand, a **short work session** can be very comfortable.
 
-## 2. When you need longer focus: choose a coworking space
+## When you need longer focus: choose a coworking space
 
 If you want to **work with focus for more than a few hours**, a **coworking space** matched to that purpose is worth considering.
 
@@ -37,7 +37,7 @@ If you want to **work with focus for more than a few hours**, a **coworking spac
 | How long you stay | Depends on the shop and crowd | Often clearer through pricing and rules |
 | Wi-Fi and power | Varies by shop | Usually set up for work |
 
-## 3. About ONE COIN COWORKING
+## About ONE COIN COWORKING
 
 **ONE COIN COWORKING** is a drop-in coworking space in **Motomachi, Kobe**.
 

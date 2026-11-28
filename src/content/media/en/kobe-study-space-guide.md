@@ -16,7 +16,7 @@ heroImageAlt: When looking for a study room in Kobe—how to choose a study spot
 
 Searching for a **study room (jishushitsu)** in Kobe turns up booth-style spaces, monthly plans, and hourly fees. You may also want a **one-day session**, **no membership**, or **more predictable rules** than a café.
 
-## 1. Four broad types of study places
+## Four broad types of study places
 
 “Study room” often brings to mind private booths, but plenty of people study in libraries or coworking spaces too. A quick overview by type makes searching easier.
 
@@ -29,7 +29,7 @@ Searching for a **study room (jishushitsu)** in Kobe turns up booth-style spaces
 
 The best fit depends on **what you’re studying** and **how often** you need the space.
 
-## 2. Checklist when comparing facilities
+## Checklist when comparing facilities
 
 Use official sites or directories and note:
 
@@ -65,7 +65,7 @@ Use official sites or directories and note:
 
 Narrow to **two or three non‑negotiables** first, then compare options.
 
-## 3. Areas in Kobe (at a glance)
+## Areas in Kobe (at a glance)
 
 For area feel rather than a shop-by-shop list:
 
@@ -75,7 +75,7 @@ For area feel rather than a shop-by-shop list:
 
 After a broad “Kobe study room” search, **filter by station and walk time**.
 
-## 4. When a study booth isn’t what you need today
+## When a study booth isn’t what you need today
 
 You might skip a monthly booth if you:
 
@@ -85,7 +85,7 @@ You might skip a monthly booth if you:
 
 **Drop-in coworking** can be an alternative—not a silent private booth, but built for desk work.
 
-## 5. ONE COIN COWORKING (Motomachi) for study sessions
+## ONE COIN COWORKING (Motomachi) for study sessions
 
 **ONE COIN COWORKING** is a drop-in space about **7 minutes on foot from Motomachi Station**. It is **not** a dedicated jishushitsu, but guests do use it for exams, courses, and writing.
 
