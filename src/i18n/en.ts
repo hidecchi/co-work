@@ -125,6 +125,8 @@ export const en: Translations = {
     backToList: "Back to column list",
     readMore: "MORE",
     publishedOn: "Published",
+    updatedOn: "Updated",
+    toc: "Contents",
     breadcrumbHome: "HOME",
     breadcrumbLabel: "Breadcrumb",
   },

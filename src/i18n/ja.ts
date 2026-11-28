@@ -125,6 +125,8 @@ export const ja: Translations = {
     backToList: "コラム一覧へ戻る",
     readMore: "MORE",
     publishedOn: "公開日",
+    updatedOn: "更新日",
+    toc: "目次",
     breadcrumbHome: "HOME",
     breadcrumbLabel: "パンくずリスト",
   },

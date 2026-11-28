@@ -94,6 +94,8 @@ export type Translations = {
     backToList: string;
     readMore: string;
     publishedOn: string;
+    updatedOn: string;
+    toc: string;
     breadcrumbHome: string;
     breadcrumbLabel: string;
   };
