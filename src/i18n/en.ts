@@ -107,7 +107,7 @@ export const en: Translations = {
     addressLine2: "Kobe, Hyogo 650-0004, Japan",
     addressNote: "(7 min walk from Motomachi Station)",
     hoursLabel: "Hours",
-    hours: "24 hours (guests under 18 may not use the space from 11 p.m. to 5 a.m.)",
+    hours: "24 hours",
     seatsLabel: "Seats",
     seats: "26 seats",
     paymentLabel: "Payment",
@@ -203,7 +203,7 @@ export const en: Translations = {
       {
         question: "What are your hours and holidays?",
         answer:
-          "We are open 24 hours, year-round. Guests under 18 may not use the space from 11 p.m. to 5 a.m. We may close occasionally for equipment maintenance; we will announce this in advance on our website and social media.",
+          "We are open 24 hours, year-round. We may close occasionally for equipment maintenance; we will announce this in advance on our website and social media.",
       },
       {
         question: "What payment methods do you accept?",

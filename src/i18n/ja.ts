@@ -107,7 +107,7 @@ export const ja: Translations = {
     addressLine2: "兵庫県神戸市中央区中山手通4丁目10-31 TOACLASS 1F",
     addressNote: "（元町駅徒歩7分）",
     hoursLabel: "営業時間",
-    hours: "24時間（18歳未満の方は23時から5時まで利用禁止）",
+    hours: "24時間",
     seatsLabel: "席数",
     seats: "26席",
     paymentLabel: "決済方法",
@@ -203,7 +203,7 @@ export const ja: Translations = {
       {
         question: "営業時間、休日を教えてください。",
         answer:
-          "24時間営業の年中無休です（18歳未満の方は23時から5時まで利用禁止）。不定期で設備メンテナンスなどのお休みを頂戴しますが、その際は事前にホームページやSNSでも告知いたします。",
+          "24時間営業の年中無休です。不定期で設備メンテナンスなどのお休みを頂戴しますが、その際は事前にホームページやSNSでも告知いたします。",
       },
       {
         question: "決済方法は何がありますか？",
