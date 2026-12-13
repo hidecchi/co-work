@@ -194,8 +194,8 @@ export const en: Translations = {
     lead: "Answers to common questions before your visit.",
     items: [
       {
-        question: "How much is the entry fee?",
-        answer: "Entry is ¥500 (tax included) for unlimited time.",
+        question: "How much does it cost?",
+        answer: "The price is ¥500 (tax included) for unlimited time.",
       },
       {
         question: "Do I need a reservation?",
