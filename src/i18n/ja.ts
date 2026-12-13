@@ -112,6 +112,8 @@ export const ja: Translations = {
     seats: "26席",
     paymentLabel: "決済方法",
     payment: "キャッシュレス決済",
+    securityLabel: "防犯体制",
+    security: "防犯カメラ・ALSOK警備員呼出ボタン設置",
   },
   media: {
     title: "コラム",

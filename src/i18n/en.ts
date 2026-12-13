@@ -112,6 +112,8 @@ export const en: Translations = {
     seats: "26 seats",
     paymentLabel: "Payment",
     payment: "Cashless only",
+    securityLabel: "Security",
+    security: "Security cameras and ALSOK guard call button",
   },
   media: {
     title: "Column",

@@ -83,6 +83,8 @@ export type Translations = {
     seats: string;
     paymentLabel: string;
     payment: string;
+    securityLabel: string;
+    security: string;
   };
   media: {
     title: string;
