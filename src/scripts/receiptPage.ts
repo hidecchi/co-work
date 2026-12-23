@@ -8,6 +8,7 @@ type ReceiptData = {
   amount: number;
   description: string;
   taxNote: string;
+  people: number;
 };
 
 function formatJstNow(): string {
@@ -22,7 +23,24 @@ function formatJstNow(): string {
   }).format(new Date());
 }
 
-function buildReceiptData(): ReceiptData {
+function parsePeopleCount(value: string): number | null {
+  if (!/^\d+$/.test(value.trim())) {
+    return null;
+  }
+
+  const people = Number(value);
+  if (
+    !Number.isInteger(people) ||
+    people < 1 ||
+    people > receiptConfig.maxPeople
+  ) {
+    return null;
+  }
+
+  return people;
+}
+
+function buildReceiptData(people: number): ReceiptData {
   const { postalCode, addressRegion, addressLocality, streetAddress } =
     siteConfig.business;
 
@@ -30,9 +48,10 @@ function buildReceiptData(): ReceiptData {
     issuedAt: formatJstNow(),
     storeName: siteConfig.name,
     address: `〒${postalCode} ${addressRegion}${addressLocality}${streetAddress}`,
-    amount: receiptConfig.amount,
-    description: receiptConfig.description,
+    amount: receiptConfig.amount * people,
+    description: `${receiptConfig.description}（${people}名）`,
     taxNote: receiptConfig.taxNote,
+    people,
   };
 }
 
@@ -64,27 +83,58 @@ function buildReceiptHtml(data: ReceiptData): string {
 }
 
 export function initReceiptPage(): void {
+  const form = document.getElementById("receipt-form");
+  const peopleInput = document.getElementById("receipt-people");
+  const formError = document.getElementById("receipt-form-error");
   const app = document.getElementById("receipt-app");
   const denied = document.getElementById("receipt-denied");
   const preview = document.getElementById("receipt-preview");
   const printBtn = document.getElementById("receipt-print");
 
-  if (!app || !denied || !preview || !printBtn) {
+  if (
+    !(form instanceof HTMLFormElement) ||
+    !(peopleInput instanceof HTMLInputElement) ||
+    !formError ||
+    !app ||
+    !denied ||
+    !preview ||
+    !printBtn
+  ) {
     return;
   }
 
   const key = new URLSearchParams(window.location.search).get("key");
 
   if (key !== receiptAccessKey) {
+    form.hidden = true;
     app.hidden = true;
     return;
   }
 
-  preview.innerHTML = buildReceiptHtml(buildReceiptData());
   window.history.replaceState(null, "", window.location.pathname);
 
-  app.hidden = false;
+  form.hidden = false;
   denied.hidden = true;
+  peopleInput.focus();
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const people = parsePeopleCount(peopleInput.value);
+    if (people === null) {
+      formError.hidden = false;
+      peopleInput.setAttribute("aria-invalid", "true");
+      peopleInput.focus();
+      return;
+    }
+
+    formError.hidden = true;
+    peopleInput.removeAttribute("aria-invalid");
+    preview.innerHTML = buildReceiptHtml(buildReceiptData(people));
+
+    form.hidden = true;
+    app.hidden = false;
+  });
 
   printBtn.addEventListener("click", () => {
     window.print();

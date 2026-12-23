@@ -36,7 +36,8 @@ const t = useTranslations(lang);
       loading="lazy"
       referrerpolicy="strict-origin-when-cross-origin"
       title={t.information.mapTitle}
-      class="information__map"></iframe>
+      class="information__map"
+    ></iframe>
     <dl class="information__list">
       <div class="information__list-item">
         <dt class="information__list-item-title">{t.information.nameLabel}</dt>
@@ -47,11 +48,11 @@ const t = useTranslations(lang);
           {t.information.addressLabel}
         </dt>
         <dd class="information__list-item-text">
-          {t.information.addressLine1}{" "}<br
-            class="information__list-item-text__br"
-          />{t.information.addressLine2}<br
-            class="information__list-item-text__br"
-          />{t.information.addressNote}
+          {t.information.addressLine1}{" "}
+          <br class="information__list-item-text__br" />
+          {t.information.addressLine2}
+          <br class="information__list-item-text__br" />
+          {t.information.addressNote}
         </dd>
       </div>
       <div class="information__list-item">

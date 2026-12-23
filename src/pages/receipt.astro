@@ -1,6 +1,9 @@
 ---
+import { receiptConfig } from "../config/receipt";
 import ReceiptLayout from "../layouts/ReceiptLayout.astro";
 import "../styles/receipt.css";
+
+const unitAmount = receiptConfig.amount.toLocaleString("ja-JP");
 ---
 
 <ReceiptLayout>
@@ -8,6 +11,38 @@ import "../styles/receipt.css";
     <p id="receipt-denied" class="receipt-page__denied">
       領収書を表示できません。
     </p>
+
+    <form id="receipt-form" class="receipt-page__form" hidden novalidate>
+      <h1 class="receipt-page__form-title">領収書の発行</h1>
+      <p class="receipt-page__form-lead">
+        ご利用人数を入力すると、領収書を表示します。
+      </p>
+      <div class="receipt-page__field">
+        <label for="receipt-people">ご利用人数</label>
+        <div class="receipt-page__people-row">
+          <input
+            id="receipt-people"
+            name="people"
+            type="number"
+            inputmode="numeric"
+            min="1"
+            max={receiptConfig.maxPeople}
+            step="1"
+            required
+            autocomplete="off"
+            aria-describedby="receipt-people-hint receipt-form-error"
+          />
+          <span class="receipt-page__people-unit">名</span>
+        </div>
+        <p id="receipt-people-hint" class="receipt-page__form-hint">
+          1名あたり¥{unitAmount}（税込）です。
+        </p>
+        <p id="receipt-form-error" class="receipt-page__form-error" hidden>
+          ご利用人数は1〜{receiptConfig.maxPeople}の整数で入力してください。
+        </p>
+      </div>
+      <button type="submit" class="receipt-page__button">領収書を表示</button>
+    </form>
 
     <div id="receipt-app" class="receipt-page__content" hidden>
       <div id="receipt-preview"></div>
@@ -42,6 +77,89 @@ import "../styles/receipt.css";
     color: #666;
     font-size: 0.95rem;
     text-align: center;
+  }
+
+  .receipt-page__form {
+    width: 100%;
+    max-width: 420px;
+    padding: 2rem 1.5rem;
+    background: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  }
+
+  .receipt-page__form-title {
+    margin: 0 0 0.75rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .receipt-page__form-lead {
+    margin: 0 0 1.5rem;
+    font-size: 0.95rem;
+    color: #444;
+    text-align: center;
+  }
+
+  .receipt-page__field {
+    display: grid;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .receipt-page__field label {
+    font-size: 0.95rem;
+    font-weight: 700;
+  }
+
+  .receipt-page__people-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .receipt-page__people-row input {
+    width: 100%;
+    padding: 0.75rem 0.85rem;
+    font: inherit;
+    font-size: 1.15rem;
+    color: #1a1a1a;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 0.25rem;
+  }
+
+  .receipt-page__people-row input:focus {
+    outline: 2px solid #1d1d1d;
+    outline-offset: 1px;
+    border-color: #1d1d1d;
+  }
+
+  .receipt-page__people-row input[aria-invalid="true"] {
+    border-color: #c62828;
+  }
+
+  .receipt-page__people-unit {
+    flex-shrink: 0;
+    font-size: 1rem;
+  }
+
+  .receipt-page__form-hint {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #555;
+  }
+
+  .receipt-page__form-error {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #c62828;
+  }
+
+  .receipt-page__form .receipt-page__button {
+    display: block;
+    width: 100%;
   }
 
   .receipt-page__content {
@@ -92,6 +210,7 @@ import "../styles/receipt.css";
     }
 
     .receipt-page__denied,
+    .receipt-page__form,
     .receipt-page__actions {
       display: none !important;
     }
