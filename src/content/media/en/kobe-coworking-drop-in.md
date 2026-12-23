@@ -8,8 +8,8 @@ keywords:
   - Kobe coworking space day use
   - Motomachi coworking
   - Sannomiya coworking
-heroImage: /eyecatch/kobe-coworking-drop-in.jpg
-heroImageAlt: Drop-in coworking space in Kobe
+heroImage: /eyecatch/kobe-coworking-drop-in.png
+heroImageAlt: Coworking spaces in Kobe | How to choose drop-in
 ---
 
 Searching for **drop-in coworking in Kobe** often mixes monthly memberships with spaces you can use for a single visit. If you only need a desk today, want to avoid signing up, or are visiting on business, check whether a space allows drop-in use and what you pay for how long.
