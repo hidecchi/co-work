@@ -60,7 +60,7 @@ See [store information](/en/#information), [how to use](/en/#howToUse), and [FAQ
 
 Good if you need a desk and network for one day in Kobe, want drop-in without membership, or are looking for an affordable option near Motomachi / Sannomiya. It is not a private silent booth, but it is set up for working sessions.
 
-![Counter and table seating inside the space](/step2.jpeg)
+![Counter and table seating inside the space](/step2.jpg)
 
 ## Comparing other spaces
 
