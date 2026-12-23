@@ -60,6 +60,8 @@ See [store information](/en/#information), [how to use](/en/#howToUse), and [FAQ
 
 Good if you need a desk and network for one day in Kobe, want drop-in without membership, or are looking for an affordable option near Motomachi / Sannomiya. It is not a private silent booth, but it is set up for working sessions.
 
+![Counter and table seating inside the space](/step2.jpeg)
+
 ## Comparing other spaces
 
 Kobe has large corporate hubs and smaller neighborhood spaces. Drop-in fees, reservations, and noise rules differ, so confirm same-day availability and payment on the operator’s site or by phone.
