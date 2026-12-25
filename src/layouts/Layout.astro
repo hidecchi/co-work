@@ -35,6 +35,10 @@ const { lang = "ja", heroImagePreload, ...seoProps } = Astro.props;
       gtag("config", "G-XET5V39L0Z");
       gtag("config", "AW-18552227826");
     </script>
+    <!-- Google tag (gtag.js) event -->
+    <script is:inline>
+      gtag("event", "manual_event_PAGE_VIEW");
+    </script>
     <Seo lang={lang} {...seoProps} />
     {
       heroImagePreload && (
